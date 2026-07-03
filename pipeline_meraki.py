@@ -6,7 +6,7 @@ vers un modele de donnees en etoile consolide.
 
 Approche : ETL en Python (cf. ADR-001)
 Categories : table de reference externe (cf. ADR-002)
-Perimetre : 2 marques sur 5 (cf. Charte de projet, Livrable 1)
+Perimetre : 3 marques sur 5 (cf. Charte de projet, Livrable 1)
 
 Le script est reproductible : il se relance de bout en bout sans
 intervention manuelle et produit les memes resultats.
