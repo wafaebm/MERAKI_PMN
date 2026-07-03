@@ -1,0 +1,1508 @@
+order_id,created_at,customer_email,sku,product_name,product_category,quantity,unit_price_eur,total_price_eur,currency
+100307,2025-01-05,client100307@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100270,2025-01-18,client100270@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100201,2025-01-20,client100201@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100797,2025-01-14,client100797@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100195,2025-01-18,client100195@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100036,2024-12-22,client100036@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100506,2024-11-11,client100506@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100624,2024-12-13,client100624@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100088,2025-01-17,client100088@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100546,2024-12-19,client100546@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100991,2024-11-28,client100991@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100842,2025-01-05,client100842@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100342,2025-01-07,client100342@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100864,2024-12-17,client100864@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100311,2024-12-25,client100311@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100700,2025-01-13,client100700@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+101023,2024-11-07,client101023@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100142,2025-01-13,client100142@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100084,2024-12-10,client100084@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100524,2024-12-15,client100524@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100501,2024-12-09,client100501@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+101028,2025-01-16,client101028@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100395,2024-12-06,client100395@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100779,2024-12-03,,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100391,2024-12-15,client100391@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100685,2025-01-04,client100685@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100839,2024-12-22,client100839@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100581,2024-12-09,client100581@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100437,2025-01-05,client100437@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100759,2025-01-08,client100759@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+101051,2024-12-18,client101051@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+101010,2024-11-12,client101010@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100484,2024-12-05,client100484@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+101019,2024-12-02,client101019@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100563,2024-11-15,client100563@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100577,2025-01-01,client100577@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100189,2024-11-17,client100189@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100484,2024-12-27,client100484@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100812,2025-01-04,client100812@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100431,2024-12-24,client100431@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100849,2024-12-31,client100849@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100893,2025-01-10,client100893@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100930,2025-01-05,client100930@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+101014,2024-11-26,client101014@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100138,2024-12-14,client100138@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100808,2024-11-23,client100808@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100756,2024-11-08,client100756@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,-1,16.5,-16.5,EUR
+100818,2024-11-16,client100818@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100821,2025-01-05,client100821@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100229,2024-12-17,client100229@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100146,2024-11-11,client100146@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100514,2025-01-13,client100514@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100804,2024-11-24,client100804@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100807,2024-11-23,client100807@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100691,2024-12-20,client100691@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100244,2024-12-13,client100244@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100432,2024-11-07,client100432@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100914,2024-12-28,client100914@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100872,2024-11-07,client100872@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100102,2024-12-28,client100102@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100927,2024-12-19,client100927@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100486,2024-11-10,client100486@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100815,2024-11-21,client100815@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100241,2024-11-21,client100241@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100456,2024-11-10,client100456@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100734,2024-12-23,client100734@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100717,2025-01-12,client100717@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100285,2024-11-07,client100285@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100254,2024-12-27,client100254@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100985,2025-01-01,client100985@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100461,2025-01-13,client100461@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100408,2025-01-16,client100408@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+101021,2024-12-21,client101021@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100876,2024-12-18,client100876@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100314,2025-01-20,client100314@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100276,2024-11-27,client100276@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100310,2024-11-29,client100310@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100640,2024-12-23,client100640@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100432,2025-01-14,client100432@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100510,2024-12-22,client100510@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100144,2024-12-15,client100144@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100940,2024-12-17,client100940@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100731,2024-12-14,client100731@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100911,2025-01-11,client100911@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100128,2024-12-26,client100128@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100894,2025-01-17,client100894@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100050,2024-12-10,client100050@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100899,2024-11-22,client100899@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100525,2024-12-20,client100525@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100269,2024-11-22,client100269@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100317,2024-12-09,client100317@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100021,2025-01-12,client100021@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100764,2024-11-27,client100764@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100886,2024-12-30,client100886@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100093,2024-12-12,client100093@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100233,2025-01-15,client100233@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100872,2024-12-09,client100872@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100418,2024-11-17,client100418@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100953,2024-12-13,client100953@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100947,2025-01-13,client100947@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100190,2024-12-05,,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100892,2024-12-29,client100892@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100879,2025-01-03,client100879@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100480,2025-01-16,client100480@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100450,2024-12-30,client100450@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100280,2024-12-02,client100280@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100398,2024-12-27,client100398@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100167,2024-12-22,client100167@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100042,2024-11-26,client100042@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100743,2024-12-08,client100743@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100049,2024-11-14,client100049@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100257,2024-12-03,client100257@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100106,2024-12-26,client100106@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101071,2024-11-20,client101071@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100173,2024-12-24,client100173@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100617,2025-01-15,client100617@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100531,2024-12-30,client100531@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100755,2025-01-16,client100755@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100536,2024-11-22,client100536@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100130,2024-12-30,client100130@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100454,2025-01-19,client100454@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101079,2024-12-07,client101079@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100476,2024-12-09,client100476@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100915,2024-11-11,client100915@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100556,2024-11-26,client100556@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100230,2024-12-11,client100230@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100505,2025-01-02,client100505@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100649,2024-11-13,client100649@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100545,2024-11-15,client100545@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100877,2024-12-09,client100877@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100501,2024-11-23,client100501@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100851,2024-12-21,client100851@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100504,2024-12-22,client100504@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100850,2024-11-30,client100850@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100753,2024-12-20,client100753@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100492,2024-12-12,client100492@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+101057,2025-01-19,client101057@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100112,2024-12-01,client100112@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100856,2024-12-07,client100856@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100190,2024-12-03,client100190@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100325,2024-12-12,client100325@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100285,2025-01-20,client100285@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100511,2024-11-16,client100511@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100919,2024-11-21,client100919@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100021,2025-01-10,client100021@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100709,2025-01-18,client100709@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100105,2024-11-10,client100105@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100239,2024-12-05,client100239@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100308,2024-11-30,client100308@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100691,2024-12-01,client100691@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100743,2024-11-07,,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100872,2025-01-07,client100872@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100863,2025-01-18,client100863@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100753,2024-11-10,client100753@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100696,2024-11-07,client100696@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100818,2024-11-19,client100818@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100478,2024-11-14,client100478@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100012,2025-01-01,client100012@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100363,2024-11-08,client100363@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+101052,2024-12-20,,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100866,2024-11-13,client100866@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100073,2024-12-21,,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100119,2024-12-28,client100119@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100002,2025-01-13,client100002@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100437,2024-12-04,client100437@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100786,2024-12-26,client100786@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100338,2024-11-28,client100338@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100150,2024-11-17,client100150@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100725,2024-12-13,client100725@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100945,2024-11-09,,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100616,2024-12-19,client100616@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100998,2024-12-09,,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100561,2025-01-16,client100561@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100755,2024-12-23,client100755@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100978,2024-11-14,client100978@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100459,2024-12-16,client100459@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100523,2024-12-17,client100523@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100674,2024-12-08,client100674@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100535,2024-12-08,client100535@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100585,2024-12-26,client100585@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100227,2024-12-01,client100227@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100982,2024-12-30,client100982@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+101051,2024-11-11,client101051@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100029,2024-12-15,client100029@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100538,2024-11-22,client100538@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100864,2025-01-20,client100864@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101014,2025-01-05,client101014@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100941,2025-01-11,client100941@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100844,2024-11-19,client100844@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100287,2024-12-07,client100287@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+101051,2024-11-22,client101051@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100324,2024-12-16,client100324@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100290,2025-01-15,client100290@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100889,2025-01-06,client100889@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100874,2024-12-05,client100874@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100990,2024-12-18,client100990@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100475,2024-12-22,client100475@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+101055,2024-12-12,client101055@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100234,2024-11-20,client100234@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100942,2024-12-05,client100942@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100017,2024-12-19,client100017@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100507,2024-12-31,client100507@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100150,2025-01-18,client100150@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100462,2024-11-19,client100462@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100090,2025-01-16,client100090@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100623,2024-12-02,client100623@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100988,2024-12-26,,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100810,2025-01-06,client100810@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100867,2024-11-22,client100867@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100578,2024-12-14,client100578@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100819,2024-11-18,,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100598,2024-12-10,client100598@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100859,2024-12-26,client100859@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100911,2024-12-25,client100911@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100161,2025-01-18,client100161@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100157,2025-01-09,client100157@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100025,2025-01-05,client100025@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100640,2024-11-28,client100640@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100342,2024-12-21,client100342@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100363,2024-11-17,client100363@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+101047,2025-01-03,client101047@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100075,2024-12-22,client100075@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100354,2024-12-12,client100354@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+101078,2024-12-16,client101078@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100619,2025-01-17,client100619@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100627,2024-12-28,client100627@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100103,2024-11-20,client100103@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100116,2024-12-13,client100116@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100411,2025-01-09,client100411@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100364,2024-12-02,client100364@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100781,2024-11-13,client100781@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100602,2024-12-04,client100602@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100795,2024-12-16,client100795@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100561,2024-12-18,client100561@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100788,2024-12-07,client100788@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100965,2025-01-11,client100965@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100819,2025-01-05,client100819@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+101039,2024-11-16,client101039@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100792,2024-12-01,client100792@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100931,2024-12-14,client100931@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100986,2024-11-12,client100986@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100732,2025-01-15,client100732@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100304,2025-01-15,client100304@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+101079,2024-12-11,client101079@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100529,2024-12-28,client100529@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100027,2024-12-02,client100027@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100123,2024-11-29,client100123@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100303,2024-12-11,client100303@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100842,2024-12-15,,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100161,2025-01-12,client100161@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100563,2025-01-11,client100563@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100061,2025-01-08,client100061@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100741,2024-11-25,client100741@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100337,2024-11-07,client100337@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100116,2025-01-12,client100116@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100692,2025-01-11,client100692@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100205,2024-12-24,client100205@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+101074,2024-12-04,client101074@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100620,2025-01-09,client100620@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100981,2024-12-24,client100981@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100665,2025-01-07,client100665@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100244,2024-11-19,client100244@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100529,2024-11-09,client100529@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101058,2025-01-17,client101058@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100628,2024-12-02,client100628@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100118,2024-12-22,client100118@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100379,2024-11-19,client100379@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100342,2025-01-14,client100342@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100268,2024-12-11,client100268@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100703,2025-01-16,client100703@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100115,2024-12-16,client100115@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100650,2025-01-11,client100650@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100601,2024-11-07,client100601@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100770,2024-12-14,client100770@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100814,2025-01-08,,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100512,2025-01-16,client100512@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100754,2024-12-25,client100754@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100625,2024-12-17,,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100565,2024-11-24,client100565@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100086,2024-12-15,client100086@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+101036,2024-12-29,client101036@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100220,2024-11-24,client100220@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100019,2024-11-14,client100019@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100850,2024-12-28,client100850@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100537,2024-12-13,client100537@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+101068,2025-01-16,client101068@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+101039,2024-12-08,client101039@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100447,2025-01-12,client100447@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100256,2025-01-17,client100256@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+101074,2024-12-26,client101074@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100072,2025-01-19,client100072@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100399,2024-12-26,client100399@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100843,2024-12-21,client100843@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100361,2024-12-15,client100361@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100732,2024-11-07,client100732@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100470,2024-12-03,client100470@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100479,2024-11-29,client100479@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100086,2024-12-04,client100086@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100840,2024-11-29,client100840@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100491,2024-12-14,client100491@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100203,2024-11-10,client100203@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100612,2024-11-20,client100612@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100057,2025-01-01,client100057@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100222,2025-01-18,client100222@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100250,2024-11-18,client100250@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100830,2025-01-07,client100830@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100812,2024-11-29,client100812@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+101069,2024-11-19,client101069@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100599,2024-12-13,client100599@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100190,2025-01-12,client100190@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100346,2024-12-03,client100346@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100691,2024-11-24,client100691@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100156,2025-01-11,client100156@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100117,2024-12-05,client100117@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100961,2025-01-17,client100961@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100535,2024-12-16,client100535@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100262,2025-01-05,client100262@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100372,2024-12-28,client100372@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100833,2024-12-31,client100833@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+101057,2024-11-29,client101057@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100997,2024-11-22,client100997@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100275,2024-11-29,client100275@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100293,2024-11-11,client100293@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100602,2024-12-01,client100602@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100942,2024-11-20,,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100726,2024-11-07,client100726@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100047,2024-12-30,client100047@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100952,2024-12-29,client100952@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100060,2024-12-03,client100060@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100531,2024-11-18,client100531@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100005,2024-12-26,client100005@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100586,2024-12-13,client100586@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100268,2024-11-18,client100268@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100161,2024-11-17,client100161@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100449,2024-12-25,client100449@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100499,2024-11-28,client100499@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100179,2024-11-13,client100179@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100124,2025-01-10,client100124@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+101021,2025-01-18,client101021@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100882,2024-11-21,client100882@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+101006,2024-12-31,client101006@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100612,2025-01-08,client100612@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+101020,2024-12-10,client101020@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100163,2024-12-17,client100163@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100071,2025-01-09,client100071@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100656,2025-01-05,client100656@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100644,2024-11-28,client100644@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100065,2025-01-09,client100065@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101056,2024-12-02,,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100396,2024-11-09,client100396@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100022,2024-11-14,client100022@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100587,2024-12-06,client100587@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100689,2024-12-31,client100689@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100498,2024-12-14,client100498@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100099,2025-01-15,client100099@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100484,2024-12-26,client100484@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100342,2024-11-29,client100342@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,17.9,-17.9,EUR
+100974,2024-12-17,client100974@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100750,2024-12-30,client100750@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100788,2024-11-21,client100788@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100628,2024-12-30,client100628@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100886,2025-01-13,client100886@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100112,2025-01-10,client100112@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100071,2024-12-13,client100071@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100752,2024-12-01,client100752@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+101079,2024-11-12,client101079@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100684,2025-01-20,client100684@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100500,2024-11-24,client100500@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100783,2024-12-11,client100783@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100761,2024-12-24,client100761@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100598,2024-12-06,client100598@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100272,2024-12-04,client100272@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100534,2024-11-20,client100534@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100877,2024-11-20,client100877@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100939,2025-01-02,client100939@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100912,2024-11-30,client100912@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100122,2025-01-02,client100122@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101045,2024-11-27,client101045@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100049,2024-12-06,client100049@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100374,2024-12-09,client100374@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100520,2024-12-06,client100520@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100477,2024-11-14,client100477@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100384,2024-12-03,client100384@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100979,2024-11-25,client100979@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100789,2024-11-08,client100789@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100630,2024-12-09,client100630@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100336,2024-12-17,client100336@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100943,2024-11-28,client100943@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100942,2024-12-21,client100942@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100704,2025-01-12,client100704@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100163,2025-01-11,client100163@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100421,2024-11-19,client100421@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100678,2024-11-18,client100678@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100859,2024-12-12,client100859@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100550,2024-12-13,client100550@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100685,2024-12-29,client100685@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100631,2025-01-16,client100631@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100145,2024-12-29,client100145@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100719,2024-11-15,client100719@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100497,2025-01-06,client100497@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100784,2025-01-20,client100784@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100079,2025-01-09,client100079@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100576,2024-12-25,client100576@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100841,2024-12-30,client100841@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100901,2024-11-30,client100901@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+101062,2024-11-24,client101062@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100167,2025-01-15,client100167@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100173,2024-12-03,client100173@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100495,2024-11-19,client100495@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100426,2025-01-10,client100426@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100067,2024-11-20,client100067@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100399,2024-11-11,client100399@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100751,2024-12-17,client100751@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100147,2024-11-19,client100147@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100805,2025-01-15,client100805@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100917,2025-01-04,client100917@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100610,2025-01-03,,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100385,2025-01-09,client100385@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100805,2024-12-04,client100805@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100454,2025-01-08,client100454@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100474,2025-01-10,client100474@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100868,2024-12-12,client100868@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100060,2025-01-13,client100060@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100858,2024-12-29,client100858@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100730,2024-12-13,client100730@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100386,2024-12-23,client100386@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100555,2024-11-09,client100555@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101076,2024-12-06,client101076@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+101023,2024-12-19,client101023@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100756,2024-12-25,client100756@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100111,2024-12-22,client100111@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100920,2024-12-17,client100920@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100495,2024-12-31,client100495@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100600,2025-01-10,client100600@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100860,2024-12-06,,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100278,2024-12-28,client100278@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100072,2024-12-11,client100072@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101048,2025-01-19,client101048@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101021,2024-12-01,client101021@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100532,2024-12-01,client100532@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100768,2025-01-02,client100768@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100241,2025-01-15,client100241@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100334,2024-12-13,client100334@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100932,2024-11-13,client100932@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100349,2025-01-13,client100349@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100447,2025-01-07,client100447@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100486,2024-11-13,client100486@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100215,2025-01-18,client100215@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100771,2024-11-23,client100771@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100219,2024-12-02,client100219@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100009,2024-11-07,client100009@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100566,2024-12-19,client100566@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100245,2024-11-18,client100245@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100044,2024-12-07,client100044@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100662,2024-11-09,client100662@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100098,2024-11-18,client100098@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100435,2024-12-24,client100435@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100793,2024-12-21,client100793@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+101023,2025-01-04,client101023@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100149,2025-01-05,client100149@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100101,2024-12-24,client100101@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100558,2024-11-07,client100558@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+101033,2025-01-09,client101033@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100710,2025-01-17,client100710@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100644,2024-12-21,client100644@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100704,2024-12-16,client100704@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100633,2024-12-22,client100633@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100470,2025-01-17,client100470@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100874,2024-12-28,client100874@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100912,2025-01-05,client100912@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100955,2024-11-22,client100955@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100134,2024-12-10,client100134@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100732,2024-11-22,client100732@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100631,2025-01-17,client100631@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100317,2024-11-18,client100317@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100967,2024-11-22,client100967@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100392,2025-01-14,,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100880,2024-11-07,client100880@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100529,2024-12-02,client100529@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100661,2025-01-08,client100661@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100105,2025-01-03,,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100390,2024-11-28,client100390@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100923,2024-12-24,client100923@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100748,2025-01-02,client100748@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100137,2024-11-09,client100137@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100008,2024-12-22,client100008@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100692,2025-01-07,client100692@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100427,2024-12-13,client100427@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100602,2024-12-08,client100602@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100108,2025-01-09,,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100245,2024-11-28,client100245@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100832,2025-01-08,client100832@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100215,2024-11-20,client100215@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100643,2024-12-15,client100643@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100122,2025-01-17,client100122@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100241,2024-12-03,client100241@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100092,2025-01-04,client100092@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100508,2025-01-10,client100508@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100140,2024-11-07,client100140@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+101065,2025-01-11,client101065@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100601,2024-12-03,client100601@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100509,2024-11-25,client100509@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100986,2024-12-04,client100986@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100652,2024-11-16,client100652@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100609,2024-11-11,client100609@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100444,2025-01-08,client100444@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100451,2025-01-06,client100451@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100066,2025-01-01,client100066@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100349,2025-01-17,client100349@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100880,2025-01-17,client100880@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100075,2025-01-09,client100075@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100664,2024-11-14,client100664@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100469,2024-12-28,client100469@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100944,2024-11-24,client100944@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100614,2025-01-19,client100614@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100277,2024-12-30,client100277@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+101032,2024-12-08,client101032@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100359,2024-12-13,client100359@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100292,2025-01-09,client100292@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100556,2025-01-03,client100556@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100826,2025-01-01,,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100215,2024-12-30,client100215@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100307,2024-12-14,client100307@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100291,2024-11-07,client100291@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100822,2024-12-15,client100822@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100347,2024-11-13,client100347@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+101018,2025-01-13,client101018@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+101010,2024-12-12,client101010@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100392,2024-11-16,client100392@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100182,2025-01-20,client100182@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100041,2024-12-10,client100041@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100677,2024-11-27,client100677@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100371,2024-11-07,client100371@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100686,2024-11-22,client100686@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+101013,2024-11-20,client101013@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100797,2024-11-24,client100797@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100467,2024-11-14,client100467@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100010,2024-12-04,client100010@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100611,2025-01-20,client100611@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+101056,2025-01-19,client101056@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100896,2024-12-24,client100896@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100052,2024-12-12,,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100866,2024-11-25,client100866@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100725,2024-11-27,client100725@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100719,2024-12-13,client100719@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100668,2024-12-23,client100668@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100467,2024-11-28,,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100787,2024-12-23,client100787@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100777,2024-12-01,client100777@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100336,2024-12-25,client100336@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100844,2025-01-05,client100844@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100115,2024-11-09,client100115@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100465,2025-01-09,client100465@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100876,2024-11-12,client100876@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100079,2025-01-14,client100079@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100545,2024-11-28,client100545@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100602,2024-11-21,client100602@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100261,2024-12-23,client100261@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100758,2025-01-12,client100758@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+101037,2025-01-10,client101037@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100877,2024-12-08,client100877@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100150,2024-12-09,client100150@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100364,2024-11-18,client100364@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100705,2024-11-29,client100705@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100771,2024-12-20,client100771@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100108,2024-12-30,client100108@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100553,2025-01-14,client100553@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100653,2024-12-09,client100653@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100523,2025-01-14,client100523@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100587,2024-12-04,client100587@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100603,2024-12-11,client100603@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,-1,22.5,-22.5,EUR
+100457,2024-12-31,client100457@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100695,2025-01-09,client100695@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100092,2024-12-28,client100092@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100800,2024-11-24,client100800@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100402,2024-12-11,client100402@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+101014,2025-01-20,client101014@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100384,2025-01-19,client100384@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100462,2024-11-26,client100462@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100316,2024-11-16,client100316@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+101031,2024-12-20,client101031@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100815,2025-01-06,client100815@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100068,2025-01-14,client100068@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100229,2024-12-08,client100229@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100332,2025-01-18,client100332@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100284,2024-12-11,client100284@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,-1,14.9,-14.9,EUR
+101035,2025-01-04,client101035@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100407,2024-12-24,client100407@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100128,2024-12-16,client100128@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100084,2024-12-10,client100084@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100735,2024-11-26,client100735@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100335,2024-11-07,client100335@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100878,2025-01-04,,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100954,2024-12-18,client100954@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100938,2025-01-15,client100938@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100012,2024-12-24,client100012@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100326,2024-12-09,client100326@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100090,2024-11-22,,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100879,2024-12-29,,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100831,2024-11-25,client100831@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100654,2024-12-04,client100654@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100140,2024-12-18,client100140@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100571,2024-12-20,client100571@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100273,2025-01-17,client100273@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100470,2024-12-31,client100470@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100280,2024-11-30,client100280@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100592,2024-12-10,client100592@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100891,2024-11-16,client100891@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+101058,2024-12-10,client101058@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100348,2024-12-20,client100348@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100467,2024-12-05,client100467@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100883,2024-12-29,client100883@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100179,2024-12-29,client100179@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100818,2024-12-19,client100818@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100873,2024-11-24,client100873@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100636,2024-12-01,client100636@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100830,2024-12-31,client100830@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100555,2025-01-16,client100555@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100710,2025-01-02,client100710@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100132,2024-11-22,client100132@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100367,2025-01-10,client100367@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100983,2024-12-28,client100983@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+101058,2025-01-02,,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100890,2024-12-14,client100890@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100897,2024-11-22,client100897@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100263,2024-12-18,client100263@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100729,2025-01-08,client100729@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100702,2024-11-17,client100702@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100050,2024-11-29,client100050@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100793,2024-12-21,client100793@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100667,2024-11-23,client100667@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100157,2025-01-03,client100157@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100277,2024-12-15,client100277@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100640,2024-12-27,client100640@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100458,2024-12-25,client100458@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100493,2025-01-10,client100493@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100893,2024-11-17,client100893@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100841,2024-12-13,client100841@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100823,2024-12-29,client100823@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100925,2024-12-31,client100925@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+101029,2024-11-24,client101029@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+101043,2025-01-16,client101043@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100305,2024-12-11,client100305@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100835,2024-11-14,client100835@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100860,2024-11-27,client100860@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100104,2024-11-20,client100104@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+101029,2024-11-26,,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100296,2024-12-30,client100296@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+101036,2024-11-18,client101036@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100815,2024-11-18,client100815@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100929,2025-01-14,client100929@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100665,2024-12-14,client100665@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100819,2024-12-17,client100819@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+101064,2024-12-19,client101064@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100788,2024-12-25,client100788@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100330,2024-12-04,client100330@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100994,2025-01-04,client100994@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100600,2024-11-18,client100600@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100123,2024-12-21,client100123@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100130,2024-11-29,,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100459,2024-11-25,client100459@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100887,2025-01-04,client100887@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100518,2024-11-28,client100518@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100277,2024-11-30,client100277@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100367,2024-12-25,client100367@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100958,2024-12-01,client100958@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100025,2024-12-12,client100025@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100299,2024-11-20,client100299@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+101069,2024-11-08,client101069@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100779,2024-12-01,client100779@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100938,2025-01-12,client100938@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100504,2025-01-15,client100504@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100432,2024-12-20,client100432@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100175,2024-12-09,client100175@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100444,2025-01-15,client100444@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100007,2024-12-17,client100007@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100077,2025-01-16,client100077@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100464,2024-12-15,client100464@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100606,2024-11-13,client100606@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100327,2024-12-18,client100327@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100217,2024-11-15,,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100201,2025-01-17,client100201@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100388,2024-12-03,client100388@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100097,2024-12-25,client100097@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100220,2024-12-23,client100220@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100190,2024-11-16,client100190@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100720,2025-01-13,client100720@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100686,2025-01-15,client100686@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100954,2024-12-06,client100954@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100541,2024-11-24,client100541@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100548,2024-12-10,client100548@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100624,2024-12-23,client100624@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100265,2025-01-13,client100265@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100158,2024-12-15,client100158@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100802,2024-12-18,client100802@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+101053,2024-11-15,client101053@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100452,2024-11-29,client100452@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100397,2024-11-07,client100397@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100991,2025-01-19,client100991@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100768,2024-11-17,client100768@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100783,2024-12-20,client100783@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100375,2024-11-26,client100375@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100212,2025-01-14,client100212@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100503,2024-12-22,client100503@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100830,2025-01-02,client100830@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100513,2024-11-19,client100513@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100311,2024-11-23,client100311@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100044,2024-11-13,client100044@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100655,2025-01-01,client100655@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100940,2024-12-15,client100940@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100462,2024-11-25,client100462@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101022,2024-12-15,client101022@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100755,2025-01-03,client100755@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100461,2024-12-09,client100461@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100383,2024-12-05,client100383@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100067,2024-11-11,client100067@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100775,2024-11-23,client100775@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100361,2024-12-30,client100361@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100364,2024-11-23,client100364@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100331,2024-11-08,client100331@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100183,2025-01-16,client100183@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100784,2024-12-19,client100784@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100412,2025-01-02,client100412@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100447,2025-01-18,client100447@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100743,2024-12-28,client100743@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100958,2024-12-04,client100958@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100285,2024-11-07,client100285@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100068,2024-11-13,client100068@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+101010,2025-01-19,client101010@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100585,2025-01-04,client100585@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100734,2024-12-20,client100734@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100118,2025-01-11,client100118@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100974,2024-11-22,client100974@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100807,2025-01-03,client100807@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100255,2025-01-12,client100255@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100922,2024-11-27,client100922@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100352,2024-12-16,client100352@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+101001,2024-12-01,client101001@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+101025,2024-11-12,client101025@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100305,2024-12-06,client100305@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100659,2025-01-18,client100659@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100185,2024-12-11,client100185@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100285,2024-12-25,client100285@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100503,2024-12-30,client100503@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100230,2024-11-13,client100230@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100931,2024-12-23,client100931@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100203,2024-12-02,client100203@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,-1,22.5,-22.5,EUR
+100539,2025-01-04,client100539@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100583,2024-11-30,client100583@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100826,2024-11-15,client100826@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100529,2024-11-25,client100529@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100679,2024-11-24,client100679@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100807,2024-11-22,,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100226,2024-12-24,client100226@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100864,2024-12-08,client100864@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100316,2025-01-03,client100316@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100355,2024-12-30,client100355@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100730,2024-12-04,client100730@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100122,2024-12-29,client100122@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100759,2024-11-17,client100759@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100438,2024-11-22,,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100125,2025-01-07,client100125@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100226,2024-12-07,client100226@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100680,2024-12-16,client100680@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100059,2024-12-26,client100059@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100353,2024-12-20,client100353@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,-1,59.9,-59.9,EUR
+100005,2025-01-19,client100005@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100812,2024-12-18,client100812@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100080,2024-12-31,client100080@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100063,2025-01-05,client100063@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100634,2025-01-20,client100634@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100150,2025-01-13,client100150@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100033,2024-11-11,client100033@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100191,2024-11-24,client100191@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100970,2024-12-12,client100970@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100207,2024-11-20,,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100133,2024-11-21,client100133@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100156,2025-01-08,client100156@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100689,2024-12-25,client100689@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100091,2024-11-12,client100091@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100483,2024-12-17,client100483@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100817,2024-11-09,client100817@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100744,2024-12-20,client100744@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100997,2024-11-26,client100997@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100488,2025-01-17,client100488@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100516,2024-12-20,client100516@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100605,2024-11-28,client100605@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100763,2024-12-25,client100763@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100109,2024-11-22,client100109@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100959,2024-11-08,client100959@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+101061,2025-01-02,client101061@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100855,2024-11-25,client100855@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100750,2024-11-23,client100750@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100467,2024-11-16,client100467@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100714,2024-11-22,client100714@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100319,2024-12-17,client100319@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100842,2025-01-08,client100842@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100142,2024-11-14,client100142@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100186,2024-12-16,,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100979,2024-12-06,client100979@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100582,2024-11-24,client100582@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100243,2025-01-07,client100243@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100550,2024-12-09,client100550@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100172,2025-01-20,client100172@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100353,2025-01-19,client100353@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100312,2024-11-11,client100312@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100466,2024-12-07,client100466@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100547,2025-01-15,client100547@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100230,2024-12-13,client100230@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100559,2024-11-21,client100559@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100753,2024-12-29,client100753@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100114,2025-01-05,client100114@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100296,2024-11-19,client100296@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100840,2024-11-19,client100840@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100331,2024-11-18,client100331@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100638,2024-12-21,client100638@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100177,2024-12-16,client100177@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+101070,2025-01-11,client101070@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100866,2025-01-20,client100866@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100138,2025-01-12,client100138@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100437,2024-11-15,client100437@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100127,2024-12-13,client100127@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,17.9,-17.9,EUR
+100706,2025-01-19,client100706@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100258,2025-01-17,client100258@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100487,2025-01-15,client100487@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100898,2024-12-26,client100898@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100505,2024-12-28,client100505@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100626,2024-11-27,client100626@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100533,2024-12-29,client100533@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100951,2024-11-07,client100951@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+101035,2025-01-18,client101035@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100277,2024-11-16,client100277@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100129,2024-12-29,client100129@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100988,2024-11-25,client100988@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100039,2024-12-18,client100039@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100705,2025-01-14,client100705@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100628,2024-11-24,client100628@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100228,2025-01-15,client100228@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100280,2024-11-30,client100280@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100797,2024-12-24,client100797@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100466,2024-11-08,client100466@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100559,2024-11-20,client100559@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100281,2024-11-26,client100281@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100662,2024-11-19,client100662@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100500,2024-11-16,client100500@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100435,2024-11-08,client100435@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100144,2024-12-25,client100144@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100206,2025-01-17,client100206@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100753,2024-12-02,client100753@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100260,2024-12-15,client100260@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100049,2025-01-12,client100049@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100476,2025-01-08,client100476@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100959,2024-11-12,client100959@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100214,2024-12-17,client100214@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100408,2024-12-14,client100408@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100308,2025-01-14,client100308@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100501,2024-12-24,client100501@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100554,2024-12-18,client100554@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100153,2025-01-03,client100153@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100673,2024-11-28,client100673@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100319,2025-01-01,client100319@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100172,2024-11-15,client100172@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100562,2024-11-20,client100562@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100873,2025-01-06,client100873@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100112,2025-01-01,client100112@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100765,2024-11-24,client100765@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+101023,2024-12-13,client101023@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100803,2024-12-21,client100803@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100873,2024-12-29,client100873@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100301,2024-12-12,client100301@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100118,2024-11-16,client100118@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100834,2024-12-15,client100834@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100953,2024-12-22,client100953@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100750,2024-12-20,client100750@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100116,2025-01-09,client100116@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100106,2024-11-20,client100106@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100383,2025-01-13,client100383@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100668,2025-01-10,client100668@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100881,2025-01-05,client100881@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100561,2024-11-09,client100561@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100831,2024-12-13,client100831@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100600,2024-11-18,client100600@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100981,2024-12-08,client100981@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100680,2024-11-15,client100680@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100083,2024-12-17,client100083@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100225,2024-12-10,client100225@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100274,2025-01-03,client100274@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100695,2024-12-01,client100695@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100672,2024-11-11,client100672@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100695,2025-01-07,client100695@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100881,2024-11-19,client100881@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100623,2024-11-10,client100623@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100175,2024-12-18,client100175@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101060,2025-01-10,client101060@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100492,2024-12-29,client100492@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100406,2024-11-28,client100406@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100832,2024-12-05,client100832@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100757,2024-11-13,client100757@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100428,2024-12-22,client100428@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100431,2025-01-08,client100431@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100876,2024-11-20,client100876@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100924,2024-11-21,client100924@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100518,2025-01-08,client100518@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100059,2024-12-19,client100059@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100647,2024-11-21,client100647@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100673,2024-12-11,client100673@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100160,2024-12-24,client100160@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100713,2025-01-15,client100713@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100986,2024-11-26,client100986@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100860,2024-11-26,client100860@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100284,2024-11-28,client100284@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100896,2024-12-24,client100896@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100651,2024-12-30,client100651@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+101057,2024-12-28,client101057@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100670,2024-12-24,client100670@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100780,2025-01-17,client100780@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100505,2024-12-15,client100505@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100005,2024-12-09,client100005@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100882,2024-12-01,client100882@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100096,2025-01-17,client100096@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100352,2024-11-20,client100352@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100177,2024-12-08,client100177@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100770,2024-12-16,client100770@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100433,2024-12-06,client100433@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100778,2024-12-10,client100778@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100800,2024-11-25,client100800@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100938,2024-12-30,client100938@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100709,2024-12-27,client100709@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100273,2024-12-11,client100273@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100931,2024-11-11,client100931@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100548,2024-12-15,client100548@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100571,2024-12-02,client100571@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100880,2024-11-24,client100880@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100697,2024-11-19,client100697@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100740,2025-01-14,client100740@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100658,2025-01-18,client100658@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100336,2025-01-07,client100336@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100286,2024-11-20,client100286@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100561,2025-01-04,client100561@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100332,2024-11-07,client100332@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100701,2025-01-17,client100701@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100999,2024-11-19,client100999@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100686,2025-01-18,client100686@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100752,2024-11-20,client100752@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100356,2024-11-18,client100356@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100215,2024-12-04,client100215@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100344,2024-12-13,client100344@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100688,2024-12-27,client100688@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100286,2024-12-31,client100286@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100008,2024-12-06,client100008@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100351,2024-11-20,client100351@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100580,2025-01-15,client100580@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100529,2025-01-08,client100529@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100605,2024-12-23,client100605@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100341,2025-01-06,client100341@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100940,2024-11-30,client100940@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100048,2024-12-29,client100048@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100402,2025-01-11,client100402@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100611,2025-01-17,client100611@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100224,2025-01-18,client100224@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100167,2024-11-17,client100167@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+101041,2024-12-28,client101041@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100295,2024-12-18,client100295@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+101074,2024-11-21,client101074@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100236,2024-11-30,client100236@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100727,2024-12-06,client100727@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100592,2024-12-27,client100592@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100629,2025-01-09,client100629@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100979,2024-12-19,client100979@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100049,2024-12-27,client100049@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100310,2024-11-15,client100310@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100738,2025-01-13,client100738@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101031,2024-12-23,client101031@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100081,2024-12-26,client100081@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100745,2024-12-06,client100745@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100497,2024-11-21,,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100402,2025-01-03,client100402@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+101037,2024-12-10,client101037@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100627,2024-12-21,client100627@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100749,2024-12-21,client100749@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100116,2024-11-29,client100116@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100023,2024-11-21,client100023@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100142,2025-01-06,client100142@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100597,2025-01-07,client100597@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100488,2024-12-18,client100488@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100262,2024-11-08,client100262@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100671,2024-12-17,client100671@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100941,2024-11-07,client100941@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100604,2024-11-08,client100604@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100602,2024-11-14,client100602@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100248,2024-12-15,client100248@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100515,2025-01-11,client100515@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100691,2024-11-15,client100691@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100700,2025-01-20,client100700@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101060,2024-11-21,client101060@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100518,2025-01-18,client100518@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100293,2025-01-07,client100293@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100414,2024-11-15,client100414@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+101030,2024-11-20,,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100766,2024-12-29,client100766@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100350,2024-11-07,client100350@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100141,2024-11-18,client100141@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100843,2024-11-27,client100843@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100410,2025-01-08,client100410@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+101005,2024-11-09,client101005@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100812,2024-12-04,client100812@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,-1,32.5,-32.5,EUR
+100768,2024-11-09,client100768@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100139,2025-01-10,client100139@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100680,2024-12-21,client100680@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100024,2025-01-13,client100024@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100455,2025-01-04,client100455@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100378,2024-11-23,client100378@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100869,2025-01-18,client100869@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100465,2024-12-01,client100465@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100897,2024-12-21,client100897@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100723,2024-11-13,client100723@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100794,2025-01-16,client100794@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100257,2025-01-04,client100257@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100959,2024-11-15,client100959@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100946,2024-11-13,client100946@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100805,2024-12-23,client100805@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100220,2025-01-13,client100220@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100011,2024-12-24,client100011@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100192,2025-01-05,client100192@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100110,2024-12-31,client100110@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100925,2025-01-12,client100925@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100883,2024-11-24,client100883@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100221,2024-11-10,client100221@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100640,2024-12-24,client100640@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100250,2024-11-07,client100250@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,-1,34.9,-34.9,EUR
+100167,2024-12-25,client100167@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100039,2024-12-11,client100039@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100835,2024-12-23,client100835@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100061,2024-12-28,client100061@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100701,2024-12-01,client100701@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100896,2025-01-08,client100896@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100207,2024-12-27,client100207@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100189,2024-12-25,client100189@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+101076,2024-11-10,client101076@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100410,2025-01-12,client100410@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100624,2024-12-31,client100624@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100091,2025-01-02,client100091@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+101068,2024-12-28,client101068@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+101049,2024-11-22,client101049@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100425,2024-11-30,client100425@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100764,2025-01-04,client100764@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100382,2025-01-10,client100382@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+101067,2025-01-13,client101067@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100263,2024-11-22,client100263@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100352,2024-12-27,client100352@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100301,2025-01-10,client100301@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101069,2024-11-12,client101069@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100929,2024-11-20,client100929@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+101015,2024-12-23,client101015@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100903,2025-01-01,client100903@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100274,2024-11-20,client100274@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100139,2025-01-03,client100139@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100740,2024-12-30,,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100523,2025-01-11,client100523@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100123,2024-11-28,client100123@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100796,2024-12-15,client100796@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100911,2024-11-23,client100911@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100350,2024-12-18,client100350@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100316,2024-11-22,client100316@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100167,2024-11-15,client100167@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100989,2024-11-25,client100989@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100819,2024-12-25,client100819@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100951,2024-11-24,client100951@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100995,2025-01-17,client100995@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100480,2024-11-21,client100480@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100076,2024-12-06,client100076@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100521,2024-12-14,client100521@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,17.9,-17.9,EUR
+100515,2024-12-05,client100515@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100953,2025-01-12,client100953@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100207,2025-01-13,client100207@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100965,2024-11-18,client100965@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100245,2024-11-26,client100245@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100802,2024-11-18,client100802@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100764,2025-01-18,client100764@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100341,2024-11-14,client100341@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100986,2025-01-06,client100986@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100892,2025-01-01,client100892@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100632,2025-01-05,client100632@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100265,2025-01-20,client100265@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100239,2024-12-15,client100239@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100127,2024-12-16,client100127@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100111,2024-12-27,client100111@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100180,2025-01-03,client100180@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100847,2024-12-16,client100847@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100624,2024-11-28,client100624@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100407,2024-12-20,client100407@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100349,2024-12-03,client100349@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100105,2025-01-12,client100105@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100646,2024-12-14,client100646@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100741,2024-12-01,client100741@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100259,2024-11-14,client100259@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+101078,2024-12-11,client101078@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100261,2024-12-11,client100261@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100438,2025-01-10,client100438@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100509,2025-01-09,client100509@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100886,2024-12-07,client100886@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100609,2024-12-10,client100609@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100328,2025-01-11,client100328@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100709,2024-12-13,client100709@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100943,2025-01-11,client100943@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100082,2024-11-21,client100082@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+101028,2024-11-24,client101028@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100594,2025-01-13,client100594@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100115,2024-11-27,client100115@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100265,2024-12-16,client100265@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100181,2024-12-04,client100181@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100679,2024-11-14,client100679@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,-1,59.9,-59.9,EUR
+100405,2025-01-10,client100405@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100597,2024-12-10,client100597@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100738,2024-12-17,client100738@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100907,2025-01-16,client100907@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100512,2024-12-26,client100512@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100993,2024-11-17,client100993@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100414,2024-12-10,client100414@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100574,2024-11-17,client100574@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100899,2024-12-05,client100899@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100844,2025-01-12,client100844@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100359,2025-01-03,client100359@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100659,2025-01-17,client100659@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100223,2024-12-19,client100223@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100794,2024-11-07,client100794@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100569,2025-01-13,client100569@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100542,2024-11-10,client100542@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100380,2025-01-14,client100380@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100026,2024-12-09,client100026@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100797,2025-01-06,client100797@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100532,2024-12-05,client100532@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100594,2024-11-07,client100594@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100633,2024-11-26,,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100682,2025-01-13,client100682@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100932,2025-01-18,client100932@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101043,2024-12-12,client101043@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100478,2024-11-14,client100478@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100708,2024-11-14,client100708@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100134,2024-11-12,client100134@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100258,2024-12-29,client100258@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100589,2024-11-18,client100589@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100799,2024-11-19,client100799@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100695,2024-12-27,client100695@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+101016,2024-11-09,client101016@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100642,2024-11-10,client100642@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+101079,2024-12-10,client101079@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100232,2024-12-04,client100232@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100865,2025-01-03,client100865@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+101013,2024-12-11,,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+101025,2025-01-10,client101025@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100594,2024-11-08,client100594@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100385,2024-11-08,client100385@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+101079,2025-01-13,client101079@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100333,2024-12-30,client100333@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100360,2024-11-22,client100360@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100771,2024-12-28,client100771@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+101072,2024-12-01,client101072@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100319,2024-11-19,client100319@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100340,2024-11-08,client100340@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100681,2024-12-30,client100681@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100144,2024-11-27,client100144@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100778,2024-12-27,client100778@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100788,2025-01-18,client100788@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100586,2025-01-17,client100586@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100011,2025-01-18,client100011@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100531,2024-11-25,client100531@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100429,2024-12-08,client100429@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,-1,14.9,-14.9,EUR
+100739,2025-01-08,client100739@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100345,2024-11-17,client100345@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100610,2024-12-01,client100610@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100420,2025-01-08,client100420@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+101078,2024-12-27,client101078@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100142,2024-11-12,client100142@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100181,2024-12-10,client100181@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100918,2024-12-20,,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+101047,2024-12-16,client101047@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100394,2024-12-18,client100394@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100174,2025-01-16,client100174@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+101071,2024-11-09,client101071@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100369,2024-11-18,client100369@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100213,2024-12-01,client100213@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100096,2025-01-18,client100096@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100502,2024-11-19,client100502@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100962,2025-01-08,,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100149,2024-12-06,client100149@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100042,2024-12-21,client100042@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100449,2024-12-22,client100449@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100600,2024-11-08,client100600@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100376,2025-01-04,client100376@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100438,2025-01-14,client100438@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100731,2025-01-07,client100731@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100835,2024-11-23,client100835@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100006,2025-01-03,client100006@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100881,2024-11-20,client100881@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100790,2025-01-02,client100790@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100946,2024-12-17,client100946@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100688,2024-12-31,client100688@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100508,2024-11-24,client100508@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100336,2025-01-05,client100336@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100014,2024-11-10,client100014@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100208,2024-12-01,client100208@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100828,2024-11-16,client100828@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100213,2024-11-21,client100213@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100503,2025-01-04,client100503@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100708,2025-01-15,client100708@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100427,2024-12-29,client100427@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100768,2024-12-30,client100768@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100354,2024-12-24,client100354@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100185,2024-12-09,client100185@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100441,2024-11-21,client100441@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100716,2025-01-19,client100716@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100010,2024-12-18,client100010@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100059,2024-11-13,client100059@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100018,2024-11-07,client100018@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100102,2025-01-01,client100102@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100862,2024-12-20,client100862@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100428,2024-12-27,client100428@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100574,2025-01-06,client100574@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100645,2024-12-15,client100645@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100124,2024-11-11,client100124@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100733,2024-12-13,client100733@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100092,2025-01-08,client100092@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+101071,2024-11-23,client101071@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100909,2025-01-12,client100909@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100444,2024-11-19,client100444@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100348,2024-11-27,client100348@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100903,2024-11-30,client100903@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100974,2024-12-18,client100974@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100336,2025-01-17,client100336@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100110,2025-01-05,client100110@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100625,2025-01-12,client100625@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100595,2025-01-06,client100595@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,-1,32.5,-32.5,EUR
+100002,2024-12-06,client100002@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100031,2025-01-06,client100031@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100689,2024-11-09,client100689@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100988,2024-11-18,client100988@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100619,2025-01-03,client100619@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100190,2024-11-14,client100190@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100900,2025-01-18,client100900@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100884,2024-11-21,client100884@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100653,2025-01-14,client100653@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100928,2024-11-14,client100928@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100149,2024-12-14,client100149@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100340,2025-01-15,client100340@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100575,2025-01-11,client100575@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+101040,2024-12-16,client101040@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100679,2024-11-10,client100679@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100874,2024-12-25,client100874@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,3,32.5,97.5,EUR
+100943,2024-12-28,client100943@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100117,2024-12-25,client100117@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100363,2025-01-19,client100363@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100270,2025-01-18,client100270@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100848,2024-12-27,client100848@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100179,2025-01-11,client100179@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100514,2024-12-06,client100514@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100408,2024-11-18,client100408@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100986,2024-12-02,client100986@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100809,2024-12-18,client100809@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100928,2024-12-05,client100928@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100904,2024-11-28,client100904@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100764,2024-11-28,client100764@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+101009,2025-01-04,client101009@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100976,2025-01-18,client100976@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100868,2025-01-06,client100868@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100866,2024-12-25,client100866@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100621,2025-01-19,client100621@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100188,2024-12-20,client100188@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+101006,2024-12-23,client101006@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100887,2024-11-18,,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100735,2024-12-01,client100735@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100479,2024-12-14,client100479@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100311,2024-12-01,client100311@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100887,2025-01-20,client100887@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100608,2025-01-14,client100608@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100088,2024-11-28,,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100182,2024-12-27,client100182@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100987,2024-11-30,client100987@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100485,2024-12-14,client100485@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100819,2024-12-23,client100819@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100290,2024-12-20,client100290@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100039,2025-01-04,,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100495,2025-01-06,client100495@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100662,2024-12-17,client100662@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100239,2024-12-13,client100239@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100129,2024-12-07,client100129@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100213,2024-11-08,client100213@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100685,2024-11-25,client100685@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100666,2024-12-05,client100666@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100101,2024-11-19,client100101@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100530,2024-12-07,client100530@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+101077,2024-12-21,,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100353,2024-12-14,,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100513,2024-11-11,client100513@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100661,2024-12-06,client100661@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100369,2024-12-02,client100369@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100440,2025-01-15,client100440@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100394,2025-01-17,client100394@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100846,2024-12-17,client100846@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100826,2024-12-15,client100826@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100384,2024-12-31,client100384@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100914,2024-11-25,client100914@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100379,2025-01-01,client100379@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100999,2025-01-04,client100999@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100565,2025-01-20,client100565@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100357,2024-11-18,client100357@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100305,2024-11-13,client100305@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100282,2024-11-25,client100282@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100933,2025-01-15,client100933@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,17.9,-17.9,EUR
+100382,2024-11-07,client100382@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100480,2025-01-12,client100480@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100419,2024-12-07,client100419@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+101036,2024-12-30,client101036@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100715,2025-01-13,client100715@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100575,2024-12-20,client100575@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100652,2024-12-11,client100652@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100834,2024-11-25,client100834@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100745,2024-12-08,client100745@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100350,2025-01-20,client100350@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100202,2024-11-30,client100202@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100778,2025-01-04,client100778@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+101073,2024-11-15,client101073@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100741,2024-12-13,client100741@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100646,2024-12-09,client100646@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100723,2024-12-27,client100723@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100244,2025-01-06,client100244@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+101001,2024-12-15,client101001@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+101032,2024-11-08,client101032@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100108,2024-11-24,client100108@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100576,2024-11-19,client100576@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100852,2024-12-18,client100852@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100071,2024-11-26,client100071@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100024,2024-11-29,client100024@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100419,2024-12-17,client100419@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101079,2025-01-17,client101079@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100166,2025-01-02,client100166@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+101032,2025-01-13,client101032@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100303,2024-11-10,client100303@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100663,2025-01-09,client100663@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100116,2024-11-08,client100116@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100108,2024-11-16,client100108@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100432,2024-12-22,client100432@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100514,2025-01-05,client100514@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100839,2024-12-01,client100839@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100379,2024-12-27,client100379@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100973,2024-11-10,client100973@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100820,2025-01-13,client100820@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100415,2025-01-18,client100415@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100088,2025-01-07,client100088@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100920,2024-12-31,client100920@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100834,2024-12-16,client100834@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100863,2024-11-29,,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100629,2024-12-03,client100629@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100376,2024-12-24,client100376@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100450,2025-01-07,client100450@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100652,2025-01-13,client100652@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100321,2024-11-25,client100321@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,3,19.9,59.7,EUR
+100794,2024-11-13,client100794@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+101004,2025-01-12,client101004@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100949,2024-11-08,client100949@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100802,2024-11-27,client100802@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100812,2024-11-24,client100812@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100811,2024-11-12,client100811@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100350,2024-11-23,,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100489,2024-11-23,client100489@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100270,2024-12-02,client100270@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100197,2024-11-08,client100197@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+100393,2024-12-02,client100393@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100270,2024-11-29,client100270@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100422,2024-11-28,client100422@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100176,2024-12-20,client100176@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100737,2024-12-30,client100737@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100017,2024-12-12,client100017@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100323,2024-11-28,client100323@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100256,2024-12-06,client100256@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100986,2025-01-14,client100986@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100742,2024-12-05,client100742@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+101068,2024-12-29,client101068@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100101,2024-12-05,client100101@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100525,2024-12-13,client100525@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100705,2025-01-10,client100705@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100880,2024-12-11,client100880@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100776,2024-12-10,client100776@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100804,2025-01-19,client100804@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100432,2025-01-07,client100432@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100494,2025-01-11,client100494@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100231,2025-01-02,client100231@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100680,2025-01-19,client100680@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100498,2024-11-15,client100498@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100111,2024-12-13,client100111@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100817,2024-11-19,client100817@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100161,2024-12-27,client100161@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100300,2024-11-17,client100300@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100107,2024-12-25,,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100681,2024-11-22,client100681@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100529,2024-11-13,client100529@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100450,2025-01-04,client100450@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100662,2024-11-13,client100662@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100208,2024-11-27,client100208@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100061,2024-12-18,client100061@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,3,16.5,49.5,EUR
+100944,2024-12-18,client100944@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100760,2024-11-10,client100760@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100073,2024-11-10,client100073@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100239,2025-01-12,,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,1,21.9,21.9,EUR
+100060,2024-11-21,client100060@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100683,2024-11-08,client100683@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+101035,2024-11-28,client101035@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,-1,59.9,-59.9,EUR
+100774,2024-12-07,client100774@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100600,2025-01-17,client100600@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100927,2024-12-23,client100927@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100464,2024-11-16,client100464@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100719,2024-11-11,client100719@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100034,2024-12-13,client100034@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100780,2025-01-20,client100780@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,2,34.9,69.8,EUR
+100744,2024-12-21,client100744@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100088,2024-12-01,client100088@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100942,2025-01-01,client100942@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100972,2024-12-18,client100972@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+101002,2024-12-03,client101002@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,-1,24.9,-24.9,EUR
+100282,2024-12-24,client100282@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100743,2024-11-16,client100743@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100445,2024-12-29,client100445@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100785,2024-11-20,client100785@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100693,2025-01-03,client100693@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100564,2025-01-06,client100564@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100454,2024-12-28,client100454@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100645,2024-11-16,client100645@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100414,2024-12-10,client100414@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100906,2024-11-19,client100906@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100551,2024-12-16,client100551@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,-1,22.5,-22.5,EUR
+100711,2024-11-18,client100711@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100853,2024-12-03,client100853@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,3,22.5,67.5,EUR
+100035,2025-01-01,client100035@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR
+101032,2025-01-15,client101032@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100954,2025-01-16,client100954@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100734,2025-01-13,client100734@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100662,2024-12-29,client100662@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100198,2024-12-26,client100198@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100171,2024-12-13,client100171@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,1,34.9,34.9,EUR
+100953,2024-12-30,client100953@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100944,2024-11-27,client100944@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100430,2025-01-15,client100430@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,3,14.9,44.7,EUR
+100118,2024-12-22,client100118@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100689,2025-01-18,client100689@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100821,2024-11-08,client100821@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,17.9,-17.9,EUR
+100514,2025-01-12,client100514@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,3,17.9,53.7,EUR
+100476,2024-11-20,,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+100311,2024-12-24,client100311@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100184,2024-12-05,client100184@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,2,22.5,45.0,EUR
+100437,2024-11-10,client100437@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100152,2025-01-19,client100152@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100690,2025-01-07,client100690@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+101019,2024-11-08,client101019@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,2,24.9,49.8,EUR
+100153,2024-12-29,client100153@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100099,2024-12-05,client100099@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100062,2024-12-27,client100062@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+101079,2025-01-12,client101079@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100995,2024-12-26,client100995@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100069,2024-11-25,client100069@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,3,29.9,89.7,EUR
+100312,2025-01-20,client100312@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+100407,2025-01-12,client100407@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+100388,2024-12-28,client100388@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100629,2025-01-03,client100629@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100072,2024-12-08,client100072@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,3,21.9,65.7,EUR
+100670,2024-11-11,client100670@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100666,2024-11-30,client100666@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100741,2024-11-09,client100741@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100846,2024-11-19,client100846@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100394,2024-11-08,client100394@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100698,2024-11-27,client100698@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,2,19.9,39.8,EUR
+100944,2024-11-23,client100944@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100121,2024-12-12,client100121@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100693,2025-01-13,client100693@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100831,2024-12-12,client100831@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,1,59.9,59.9,EUR
+100104,2024-11-21,client100104@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100741,2024-11-15,client100741@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,1,29.9,29.9,EUR
+101047,2024-11-27,client101047@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,2,32.5,65.0,EUR
+100313,2025-01-20,client100313@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100606,2024-12-17,client100606@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100292,2024-12-02,client100292@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,1,14.9,14.9,EUR
+100737,2024-12-01,client100737@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,1,17.9,17.9,EUR
+100380,2024-12-09,client100380@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100052,2025-01-11,client100052@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+100624,2024-12-29,client100624@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,3,18.9,56.7,EUR
+100358,2024-11-22,client100358@mail.fr,ECL-MK-001,Palette Fards a Paupieres,Makeup,2,29.9,59.8,EUR
+101059,2024-12-01,client101059@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100404,2024-12-05,client100404@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100460,2024-12-05,client100460@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100718,2025-01-04,client100718@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100503,2025-01-05,client100503@mail.fr,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,2,17.9,35.8,EUR
+100097,2025-01-11,client100097@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,2,18.9,37.8,EUR
+100956,2024-12-18,client100956@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100903,2024-12-27,client100903@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,1,16.5,16.5,EUR
+100899,2024-12-31,client100899@mail.fr,ECL-HC-002,Huile Capillaire Nourrissante,Haircare,2,21.9,43.8,EUR
+100919,2024-11-17,client100919@mail.fr,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,2,14.9,29.8,EUR
+100538,2024-12-21,client100538@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100413,2024-12-26,client100413@mail.fr,ECL-MK-003,Fond de Teint Fluide,Makeup,3,34.9,104.7,EUR
+101004,2025-01-01,client101004@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,1,24.9,24.9,EUR
+100783,2024-11-26,client100783@mail.fr,ECL-SK-003,Masque Argile Purifiant,Skincare,1,18.9,18.9,EUR
+100268,2024-12-11,client100268@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100375,2024-11-26,client100375@mail.fr,ECL-SK-002,Serum Vitamine C 30ml,Skincare,1,32.5,32.5,EUR
+100450,2025-01-07,client100450@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,2,59.9,119.8,EUR
+100538,2024-11-22,client100538@mail.fr,ECL-FR-001,Eau de Parfum 50ml,Fragrance,3,59.9,179.7,EUR
+100597,2024-12-10,client100597@mail.fr,ECL-MK-002,Rouge a Levres Mat,Makeup,2,16.5,33.0,EUR
+100467,2024-11-16,client100467@mail.fr,ECL-BC-002,Gommage Corps Sucre,Bodycare,1,19.9,19.9,EUR
+100374,2024-12-09,client100374@mail.fr,ECL-FR-002,Brume Parfumee Corps,Fragrance,1,22.5,22.5,EUR
+101067,2025-01-13,client101067@mail.fr,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,3,24.9,74.7,EUR

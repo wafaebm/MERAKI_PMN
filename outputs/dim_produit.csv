@@ -1,0 +1,37 @@
+produit_id,nom_produit,categorie,categorie_source,reference_produit
+1,Serum Vitamine C 30ml,Soin du visage,Skincare,ECL-SK-002
+2,Shampoing Reparateur 250ml,Soin des cheveux,Haircare,ECL-HC-001
+3,Masque Argile Purifiant,Soin du visage,Skincare,ECL-SK-003
+4,Creme Hydratante Visage 50ml,Soin du visage,Skincare,ECL-SK-001
+5,Gommage Corps Sucre,Soin du corps,Bodycare,ECL-BC-002
+6,Palette Fards a Paupieres,Maquillage,Makeup,ECL-MK-001
+7,Eau de Parfum 50ml,Parfum,Fragrance,ECL-FR-001
+8,Lait Corps Hydratant 400ml,Soin du corps,Bodycare,ECL-BC-001
+9,Rouge a Levres Mat,Maquillage,Makeup,ECL-MK-002
+10,Brume Parfumee Corps,Parfum,Fragrance,ECL-FR-002
+11,Fond de Teint Fluide,Maquillage,Makeup,ECL-MK-003
+12,Huile Capillaire Nourrissante,Soin des cheveux,Haircare,ECL-HC-002
+13,Tapis de Bain Antiderapant,Salle de bain,Salle de bain,LUM-SDB-001
+14,Set Casseroles Inox x5,Cuisine,Cuisine,LUM-CUI-001
+15,Perceuse Visseuse 18V,Bricolage,Bricolage,LUM-BRI-001
+16,Lampe de Table Design,Salon,Salon,LUM-SAL-003
+17,Planche a Decouper Bambou,Cuisine,Cuisine,LUM-CUI-003
+18,Set Accessoires Salle de Bain,Salle de bain,Salle de bain,LUM-SDB-002
+19,Coussin Decoratif Velours,Salon,Salon,LUM-SAL-001
+20,Plaid Polaire 150x200,Salon,Salon,LUM-SAL-002
+21,Robot Multifonction,Cuisine,Cuisine,LUM-CUI-002
+22,Oreiller Memoire de Forme,Chambre,Chambre,LUM-CHA-002
+23,Jardiniere Resine 60cm,Jardin,Jardin,LUM-JAR-001
+24,Parure de Lit 220x240,Chambre,Chambre,LUM-CHA-001
+25,Chaussettes Techniques x3,Chaussures,Chaussures/Running,FRM-RUN-002
+26,Casque Velo Route,Equipement,Equipement/Cyclisme,FRM-VEL-001
+27,Chaussures Running ProAir,Chaussures,Chaussures/Running,FRM-RUN-001
+28,Tapis de Fitness Premium,Equipement,Equipement/Fitness,FRM-FIT-001
+29,T-Shirt Technique Respirant,Vetements,Vetements/Training,FRM-VET-002
+30,Halteres Reglables 20kg,Equipement,Equipement/Fitness,FRM-FIT-002
+31,Legging Sport Femme,Vetements,Vetements/Training,FRM-VET-001
+32,Bande de Resistance Set,Equipement,Equipement/Fitness,FRM-FIT-003
+33,Gants Cyclisme Ete,Equipement,Equipement/Cyclisme,FRM-VEL-002
+34,Veste Running Impermeable,Vetements,Vetements/Running,FRM-VET-003
+35,Lunettes de Natation Anti-Buee,Equipement,Equipement/Natation,FRM-NAT-002
+36,Maillot de Bain Natation,Equipement,Equipement/Natation,FRM-NAT-001

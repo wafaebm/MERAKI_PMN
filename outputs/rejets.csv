@@ -1,0 +1,19 @@
+marque,commande_id,date_commande,reference_produit,nom_produit,categorie_source,quantite,montant_ligne,motif_rejet
+ECLAT,100756,2024-11-08,ECL-MK-002,Rouge a Levres Mat,Makeup,-1,-16.5,quantite <= 0
+ECLAT,100342,2024-11-29,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,-17.9,quantite <= 0
+ECLAT,100603,2024-12-11,ECL-FR-002,Brume Parfumee Corps,Fragrance,-1,-22.5,quantite <= 0
+ECLAT,100284,2024-12-11,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,-1,-14.9,quantite <= 0
+ECLAT,100203,2024-12-02,ECL-FR-002,Brume Parfumee Corps,Fragrance,-1,-22.5,quantite <= 0
+ECLAT,100353,2024-12-20,ECL-FR-001,Eau de Parfum 50ml,Fragrance,-1,-59.9,quantite <= 0
+ECLAT,100127,2024-12-13,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,-17.9,quantite <= 0
+ECLAT,100812,2024-12-04,ECL-SK-002,Serum Vitamine C 30ml,Skincare,-1,-32.5,quantite <= 0
+ECLAT,100250,2024-11-07,ECL-MK-003,Fond de Teint Fluide,Makeup,-1,-34.9,quantite <= 0
+ECLAT,100521,2024-12-14,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,-17.9,quantite <= 0
+ECLAT,100679,2024-11-14,ECL-FR-001,Eau de Parfum 50ml,Fragrance,-1,-59.9,quantite <= 0
+ECLAT,100429,2024-12-08,ECL-HC-001,Shampoing Reparateur 250ml,Haircare,-1,-14.9,quantite <= 0
+ECLAT,100595,2025-01-06,ECL-SK-002,Serum Vitamine C 30ml,Skincare,-1,-32.5,quantite <= 0
+ECLAT,100933,2025-01-15,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,-17.9,quantite <= 0
+ECLAT,101035,2024-11-28,ECL-FR-001,Eau de Parfum 50ml,Fragrance,-1,-59.9,quantite <= 0
+ECLAT,101002,2024-12-03,ECL-SK-001,Creme Hydratante Visage 50ml,Skincare,-1,-24.9,quantite <= 0
+ECLAT,100551,2024-12-16,ECL-FR-002,Brume Parfumee Corps,Fragrance,-1,-22.5,quantite <= 0
+ECLAT,100821,2024-11-08,ECL-BC-001,Lait Corps Hydratant 400ml,Bodycare,-1,-17.9,quantite <= 0
